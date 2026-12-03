@@ -44,6 +44,6 @@ https://tarea4-sismos-toji3rm58iinwtynpca5ay.streamlit.app/
 
 ## Autoría
 
-Eder Cárdenas · Grupo 13 · Programación para el análisis de datos (203008069) · Universidad Nacional Abierta y a Distancia (UNAD) · 2 de diciembre de 2026.
+Eder Cárdenas · Grupo 13 · Programación para el análisis de datos (203008069) · Universidad Nacional Abierta y a Distancia (UNAD) · 7 de diciembre de 2026.
 
 Datos: U.S. Geological Survey, *Significant earthquakes, 1965–2016*, Kaggle.
