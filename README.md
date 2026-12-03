@@ -1,6 +1,6 @@
 # Sismos significativos del mundo, 1965–2016 · Dashboard interactivo
 
-[![Streamlit App](https://shields.io)](https://streamlit.app)
+**[🔗 Abrir Dashboard interactivo en Streamlit](https://streamlit.app)**
 
 ## Descripción
 
