@@ -96,7 +96,7 @@ def fig_mapa(d, tope=4000):
     m = m.assign(Tamaño=(m["Magnitude"] - 5) ** 3 + 1)
     fig = px.scatter_geo(
         m, lat="Latitude", lon="Longitude", color="Depth", size="Tamaño", size_max=16,
-        color_continuous_scale=[[0, CLARO], [0.35, TURQUESA], [1, "#0B2D5B"]],
+        color_continuous_scale=[[0, "#FADBD8"], [0.35, "#E74C3C"], [1, "#78281F"]], # Escala de rojos
         hover_name="Tipo de evento",
         hover_data={"Magnitude": ":.1f", "Depth": ":.0f", "Año": True, "Latitude": False,
                     "Longitude": False, "Tamaño": False},
