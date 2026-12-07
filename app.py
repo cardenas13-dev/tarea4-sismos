@@ -1,5 +1,5 @@
 """Tarea 4 - Programación para el análisis de datos (UNAD, 203008069)
-Estudiante: Eder Cárdenas - Grupo 13
+Estudiante: Eder Cárdenas - Grupo 13 
 
 Aquí llevé al dashboard el EDA de mi Tarea 3 (sismos significativos 1965-2016, USGS/Kaggle),
 pensando en alguien que no sabe de estadística.
